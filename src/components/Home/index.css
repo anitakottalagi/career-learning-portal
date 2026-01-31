@@ -1,0 +1,77 @@
+.home-container{
+    background-image: linear-gradient(to top,rgb(0, 0, 44),rgb(0, 0, 102));
+    height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+}
+.banner-text{
+    color: white;
+    font-family: 'Roboto';
+    font-weight: bold;
+}
+.home-link-style{
+    text-decoration: none;
+    margin: 10px;
+}
+.home-button{
+    width: fit-content;
+    padding: 7px;
+    padding-left: 10px;
+    padding-right: 10px;
+    text-align: center;
+    background-color: rgb(0, 0, 102);
+    border: 0px;
+    color: white;
+    font-family: 'Roboto';
+    border-radius: 5px;
+    height: fit-content;
+    font-size: 17px;
+}
+.button-card{
+    display: flex;
+    flex-direction: row;
+}
+.pro-btn {
+  position: relative;
+  padding: 14px 34px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  background: rgb(0, 0, 102);
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  letter-spacing: 0.3px;
+  transition: all 0.3s ease;
+}
+
+/* Gradient Border */
+.pro-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 2px;
+  background: linear-gradient(
+    135deg,
+    #2FA4FF,
+    #1E5F9A,
+    #6C5CE7
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+/* Hover effect */
+.pro-btn:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 10px 30px rgba(47, 164, 255, 0.25),
+    inset 0 0 12px rgba(47, 164, 255, 0.2);
+}

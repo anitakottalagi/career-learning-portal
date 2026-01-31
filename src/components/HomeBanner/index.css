@@ -1,0 +1,27 @@
+.banner-background{
+    width: 25vw;
+    padding-top: 10px;
+    background-image: linear-gradient(to bottom,#0c1524,#060b13);
+    height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.explore-btn{
+   margin-left: 15px;
+    background-color: rgb(224, 228, 232);
+    border: 0px;
+    border-radius: 5px;
+    padding: 7px;
+    color: rgb(0, 0, 0);
+    font-family: "Roboto";
+}
+.banner-img{
+    width: 99%;
+}
+.banner-text{
+    color: #ffffff;
+    font-family: "Roboto";
+    font-weight: bold;
+    margin-left: 15px;
+}

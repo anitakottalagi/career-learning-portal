@@ -1,0 +1,89 @@
+.roadmap-container{
+    width: 97%;
+    padding: 25px;
+}
+.step-item{
+    width: 50vw;
+    padding: 10px;
+    border: 2px solid rgb(22, 22, 22);
+    margin-bottom: 15px;
+    border-radius: 7px;
+    list-style-type: none;
+}
+.step-title{
+    color: #3a31ed;
+    font-family: 'Roboto';
+    font-weight: bold;
+    margin-top: 0px;
+}
+.step-details{
+    color: rgb(32, 32, 36);
+    font-family: 'Roboto';
+    font-weight: bold;
+    margin-bottom: 0px;
+}
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f5f7fa;
+}
+
+.roadmap {
+  width: 40vw;
+  margin: 40px auto;
+  margin-left: 40px;
+}
+
+.roadmap{
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.step {
+  position: relative;
+  background: #ffffff;
+  border-left: 4px solid #4f46f7;
+  padding: 12px;
+  margin: 15px 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  border-radius: 6px;
+}
+.roadmap-resourse{
+  display: flex;
+  flex-direction: row;
+}
+.step::before {
+  content: "";
+  position: absolute;
+  left: -10px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 12px;
+  height: 12px;
+  background: #3027ed;
+  border-radius: 50%;
+}
+.roadmap-heading{
+  color: #0e0d22;
+}
+.resourse-conatiner{
+  background-color: #03003d;
+  width: 40%;
+  padding: 20px;
+}
+.resourse-heading{
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-weight: bold;
+}
+.link-title{
+  color: #f4f2f2;
+  font-family: 'Roboto';
+  font-weight: bold;
+}
+.resourse-item{
+  background-color: #050151;
+  padding: 15px;
+  border-radius: 7px;
+  width: fit-content;
+  margin-bottom: 20px;
+}

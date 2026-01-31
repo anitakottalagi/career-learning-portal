@@ -1,0 +1,108 @@
+.register-background{
+    height: 100vh;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.animated-gradient {
+  background: linear-gradient(
+    90deg,
+    #4f46e5,
+    #9333ea,
+    #06b6d4
+  );
+  background-size: 300% 300%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientMove 4s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+.register-form{
+  width: 22vw;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.15);
+  border-radius: 7px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  margin-bottom: 15px;
+}
+.label{
+    color: #1c1b20;
+    font-family:'Roboto';
+}
+.input-field{
+    width: 97%;
+    border: 2px solid #b8b6ba;
+    background-color: none;
+    border-radius: 6px;
+    padding: 6px;
+    color: #46454a;
+    font-family:'Roboto';
+    outline: none;
+    margin-bottom: 10px;
+}
+.register-btn{
+    border: 1px solid #085fd1f1;
+    background-color: #085fd1f1;
+    padding: 5px;
+    color: #ffffff;
+    font-family:'Roboto';
+    border-radius: 5px;
+    margin: 15px;
+    width: 8vw;
+    text-align: center;
+    height: 5vh;
+}
+
+.input-label {
+  margin-bottom: 0px;
+  font-family: 'Roboto';
+  font-weight: bold;
+  font-size: 12px;
+  line-height: 16px;
+  color: #475569;
+}
+.user-input-field {
+  font-size: 14px;
+  height: 40px;
+  border: 1px solid #d7dfe9;
+  background-color: #e2e8f0;
+  color: #64748b;
+  border-radius: 2px;
+  margin-top: 5px;
+  padding: 8px 16px 8px 16px;
+  outline: none;
+}
+.website-logo-img{
+  width: 50px;
+  height:50px;
+}
+.form-heading{
+  color: #020116;
+  font-family: "Roboto";
+  font-weight: bold;
+  font-size: 30px;
+  margin-bottom: 0px;
+  text-align: center;
+}
+.form-heading-span{
+  color: #5249ff;
+  font-family: "Roboto";
+  font-weight: bold;
+  font-size: 20px;
+  text-align: center;
+  margin-top: 0px;
+  margin-bottom: 35px;
+}
+.error-message{
+  color: rgb(249, 36, 36);
+  font-family: "Roboto";
+}

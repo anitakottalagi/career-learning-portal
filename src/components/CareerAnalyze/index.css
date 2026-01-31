@@ -1,0 +1,97 @@
+.active-skill-btn{
+    background-color: rgb(20, 85, 223);
+    color: #ffffff;
+    border: 2px solid rgb(20, 85, 223);
+    border-radius: 10px;
+    padding: 5px;
+    width: fit-content;
+    margin: 10px;
+    font-weight: bold;
+}
+.skill-btn{
+    background-color: #ffffff;
+    color: rgb(23, 22, 22);
+    border: 2px solid rgb(23, 22, 22);
+    border-radius: 10px;
+    padding: 5px;
+    width: fit-content;
+    margin: 10px;
+    font-weight: bold;
+}
+.analyze-card{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.skills-container{
+    width: 95vw;
+    padding: 20px;
+}
+.skill-heading{
+    color: rgb(20, 20, 20);
+    font-family: "Roboto";
+    font-weight: bold;
+}
+.analyze-btn{
+    padding: 6px;
+    width: fit-content;
+    border: 2px solid rgb(0, 0, 147);
+    border-radius: 5px;
+    background-color: rgb(20, 20, 230);
+    color: #ffffff;
+    font-family: "Roboto";
+    height: fit-content;
+}
+.analyze-container{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.analyze-heading{
+    color: rgb(20, 20, 20);
+    font-family: "Roboto";
+    font-weight: bold;
+    align-self: flex-start;
+}
+.result-card{
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+    border-radius: 7px;
+    padding: 15px;
+    width: 40vw;
+    height: fit-content;
+    border: 0px;
+    background-color: rgb(7, 53, 170);
+    color: #e9e6e6;
+    font-family: "Roboto";
+    font-weight: bold;
+    margin: 10px;
+}
+.missing-card{
+    width: 97%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    list-style-type: none;
+    margin-top: 0px;
+}
+.missing-item{
+    margin-right: 5px;
+    border: 1px solid #e9e6e6 ;
+border-radius: 3px;
+padding: 4px;
+margin-top: 0px;
+font-weight: lighter;
+}
+.back-btn{
+     background-color: #ffffff;
+    color:rgb(20, 85, 223);
+    border: 2px solid rgb(20, 85, 223);
+    border-radius: 10px;
+    padding: 5px;
+    width: fit-content;
+    margin: 10px;
+    font-weight: bold;
+}
